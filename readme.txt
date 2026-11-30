@@ -20,3 +20,7 @@ Features
 3. Run the following command:
 bash
 python main.py
+
+MY UPDATE on error handling:
+The passgen.py file could actually use numbers of error handling but I have only gone for the non-numeric  input for the character count.
+I did this because it's the first thing the user sees and it's a bummer when user types anythhing other than integer to the "How many characters do you want to choose?" question and the program crashes.
